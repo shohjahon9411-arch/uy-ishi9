@@ -14,17 +14,25 @@
     <header>
         <div class="bg-[#454F5B] ">
             <div class="containers flex mx-auto py-2 relative">
-                <p class="text-white w-[100%] text-center">Скидка 10% по промокоду “ZAMOK” на все заказы до 10.09</p>
-                <a class="text-white underline absolute right-0" href="#">Обратный звонок</a>
+                <p class="text-white w-[100%] text-center text-[12px] sm:text-[14px] md:text-[15px] xl:text-[16px]">
+                    Скидка 10% по
+                    промокоду “ZAMOK” на
+                    все заказы
+                    до 10.09
+                </p>
+                <a class="text-white underline absolute right-0 hidden xl:block" href="#">Обратный звонок</a>
             </div>
         </div>
-        <div class="border-b">
+        <div class="border-b px-5 xl:px-0">
             <div class="containers flex py-5 justify-between items-center ">
-                <div class="flex w-[50%] justify-between">
-                    <a href="#">
+                <div class="xl:flex w-[50%] justify-between">
+                    <a href="#" class="hidden md:block">
                         <img src="./images/icons/logo.svg" alt="logo images">
                     </a>
-                    <nav class="flex items-center gap-8">
+                    <button class="block md:hidden">
+                        <img src="./images/icons/menu-icon.svg" alt="meni icon">
+                    </button>
+                    <nav class="hidden xl:flex items-center gap-8">
                         <a class="text-[#161C24] text-[20px] font-light" href="#">Главная</a>
                         <select class="text-[#161C24] text-[20px] font-light p-0">
                             <option selected disabled value="one">Каталог</option>
@@ -37,7 +45,7 @@
                     </nav>
                 </div>
                 <div class="flex gap-6">
-                    <a href="tel:+7 (966) 55 88 499" class="flex items-center gap-2">
+                    <a href="tel:+7 (966) 55 88 499" class="hidden md:flex items-center gap-2">
                         <img width="20" height="20" src="./images/icons/phone.svg" alt="phone image">
                         <span class="hover:text-blue-400">+7 (966) 55 88 499</span>
                     </a>
@@ -50,20 +58,23 @@
     </header>
     <main>
         <section class="hero-section bg-[#00000005]">
-            <div class="containers pb-20">
-                <div class="flex items-center justify-evenly w-full">
-                    <img class="w-[550px]" src="./images/image/hero-image-png.png" alt="hero images">
-                    <div class="w-[604px]">
-                        <h1 class="text-[44px] font-semibold leading-[64px]"> Golden Soft <br>
+            <div class="containers pb-20 px-5 xl:px-0">
+                <div
+                    class="flex flex-col justify-center items-center  xl:flex-row xl:items-center xl:justify-evenly w-full">
+                    <img class="max-w-[550px] xl:w-[550px]" src="./images/image/hero-image-png.png" alt="hero images">
+                    <div class="max-w-[604px] xl:w-[604px] w-full">
+                        <h1 class="text-[22px] xl:text-[44px] font-semibold xl:leading-[64px]"> Golden Soft <br>
                             GS-200Z-5 для офиса</h1>
-                        <p class="text-[#454F5B] text-[14px] font-normal w-[287px] pt-5">Замок дверной электронный
+                        <p class="hidden md:block text-[#454F5B] text-[14px] font-normal w-[287px] pt-5">Замок дверной
+                            электронный
                             Golden
                             Soft
                             GS-200Z-5
                             имеет роскошный глянцевый
                             блеск, четкие линии,
                             красивые формы.</p>
-                        <p class="text-[#454F5B] text-[14px] font-normal w-[287px] pt-4">Подходит для установки на
+                        <p class="hidden md:block text-[#454F5B] text-[14px] font-normal w-[287px] pt-4">
+                            Подходит для установки на
                             деревянную/межкомнатную
                             дверь.</p>
                         <span class="text-[#454F5B] text-[14px] font-normal pt-8 inline-block">Цена</span>
@@ -71,14 +82,12 @@
                             <span class="text-[24px] font-semibold">33 000₽</span>
                             <span class="text-[24px] font-normal text-[#A4A4A4] line-through">37 000₽</span>
                         </div>
-                        <button class="bg-[#4295E4] text-white py-3 px-9 mt-4 inline-block">Добавить в корзину</button>
+                        <button class="w-full xl:w-auto bg-[#4295E4] text-white py-3 px-9 mt-4 inline-block">Добавить в
+                            корзину</button>
                     </div>
                 </div>
-                <div class="w-[180px] mx-auto flex items-center justify-between">
-                    <button class="w-8 h-8">
-                        <button>
-                            <button>
-                                ‹</button>
+                <div class="w-full mt-10 xl:mt-5 xl:w-[180px] mx-auto flex items-center justify-between">
+                    <button class="w-8 h-8">‹<button>
                             <div class="flex items-center gap-2">
                                 <span class=" w-6 h-6  rounded-full flex items-center justify-center">
                                     <span class="bg-[#4295E4] w-2 h-2 inline-block rounded-full"></span>
@@ -96,40 +105,44 @@
             </div>
         </section>
         <section>
-            <div class="review-wrapper bg-[#7bbfffcc]">
-                <div class="containers flex justify-around items-center p-1">
-                    <div class="reciev text-center">
-                        <h5>5,567</h5>
-                        <p>Счастливых клиентов</p>
+            <div class=" sm:text-[16px] md:review-wrapper bg-[#F2F8FF] p-10">
+                <div class="sm:flex xl:justify-around items-center p-1">
+                    <div class="">
+                        <div class="reciev text-center">
+                            <h5 class="text-[24px] md:text-[32px]">372</h5>
+                            <p class="text-[14px] md:text-[16px]">Продаж в день</p>
+                        </div>
+                        <div class="reciev text-center">
+                            <h5 c class="text-[24px] md:text-[32px]">20</h5>
+                            <p class="text-[14px] md:text-[16px]">Лет на рынке</p>
+                        </div>
                     </div>
-                    <div class="reciev text-center">
-                        <h5>1245</h5>
-                        <p>Продуктов на выбор</p>
-                    </div>
-                    <div class="reciev text-center">
-                        <h5>372</h5>
-                        <p>Продаж в день</p>
-                    </div>
-                    <div class="reciev text-center">
-                        <h5>20</h5>
-                        <p>Лет на рынке</p>
+                    <div class="">
+                        <div class="reciev text-center">
+                            <h5 class="text-[24px] md:text-[32px]">372</h5>
+                            <p class="text-[14px] md:text-[16px]">Продаж в день</p>
+                        </div>
+                        <div class="reciev text-center">
+                            <h5 c class="text-[24px] md:text-[32px]">20</h5>
+                            <p class="text-[14px] md:text-[16px]">Лет на рынке</p>
+                        </div>
                     </div>
                 </div>
             </div>
-            <div class="containers">
-                <h2 class="text-[44px] text-center  font-[600] ">Почему GoldenService?</h2>
-                <div class="work-wrapper  ">
+            <div class="containers mt-20">
+                <h2 class="text-[44px] text-center  font-[600] mt-20">Почему GoldenService?</h2>
+                <div class="work-wrapper ">
                     <div class="why-cars-wrapper">
-                        <div class="why-card w-[393px]">
-                            <img src="images/image/return.png" alt="return" class="ml-[160px] return-img">
+                        <div class=" xl:why-card w-[393px]">
+                            <img src="images/image/return.png" alt="return" class="ml-[160px] return-img w-[76px]">
                             <p class="text-center">Возврат удвоенной стоимости каждого замка в случае брака.</p>
                         </div>
                         <div class="why-card w-[393px]">
-                            <img src="images/image/return.png" alt="return" class="ml-[160px] return-img">
+                            <img src="images/image/evaluate.png" alt="return" class="ml-[160px] return-img w-[82px]">
                             <p class="text-center">Возврат удвоенной стоимости каждого замка в случае брака.</p>
                         </div>
                         <div class="why-card w-[393px]">
-                            <img src="images/image/return.png" alt="return" class="ml-[160px] return-img">
+                            <img src="images/image/return.png" alt="return" class="ml-[160px] return-img w-[76px]">
                             <p class="text-center">Возврат удвоенной стоимости каждого замка в случае брака.</p>
                         </div>
                     </div>
@@ -137,46 +150,48 @@
         </section>
         <section class="mt-[50px]">
             <div class="containers">
-                <h2 class="text-[44px] text-center">Категории</h2>
-                <div class="cotegory-card-wrapper flex w-[1200px]">
+                <h2 class="text-[44px] text-center font-[600]">Категории</h2>
+                <div class="cotegory-card-wrapper flex flex-wrap  gap-10 mt-30">
                     <div class="cotegory-card relative">
                         <img src="images/image/hotel.png" alt="hotel">
-                        <h2 class="absolute bottom-[200px] text-[22px] font-[400]">Для отелей</h2>
-                        <button class="absolute bottom-[100px] border-[1px] border-solid-[black] p-[12px]">
+                        <h2 class="absolute bottom-[100px] left-10 text-[22px] font-[400]">Для отелей</h2>
+                        <button
+                            class="absolute w-[220px] bottom-[40px] left-10 border-[1px] border-solid-[black] p-[12px]">
                             Перейти
                         </button>
                     </div>
                     <div class="cotegory-card relative">
-                        <img src="images/image/hotel.png" alt="hotel">
-                        <h2 class="absolute bottom-[200px] text-[22px] font-[400]">Для отелей</h2>
-                        <button class="absolute bottom-[100px] border-[1px] border-solid-[black] p-[12px]">
+                        <img src="images/image/shksaf.png" alt="hotel">
+                        <h2 class="absolute bottom-[100px] left-10 text-[22px] font-[400]">Для шкафчиков</h2>
+                        <button
+                            class="absolute w-[220px] bottom-[40px] left-10 border-[1px] border-solid-[black] p-[12px]">
+                            Перейти
+                        </button>
+                    </div>
+                    <div class="cotegory-card relative">
+                        <img src="images/image/ofis.png" alt="hotel">
+                        <h2 class="absolute bottom-[100px] left-10 text-[22px] font-[400]">Для офисов</h2>
+                        <button
+                            class="absolute w-[220px] bottom-[40px] left-10 border-[1px] border-solid-[black] p-[12px]">
+                            Перейти
+                        </button>
+                    </div>
+                    <div class="cotegory-card relative">
+                        <img src="images/image/house.png" alt="hotel">
+                        <h2 class="absolute bottom-[100px] left-10 text-[22px] font-[400]">Замки для дома</h2>
+                        <button
+                            class="absolute w-[220px] bottom-[40px] left-10 border-[1px] border-solid-[black] p-[12px]">
                             Перейти
                         </button>
                     </div>
                 </div>
-                <div class="cotegory-card-wrapper flex w-[1200px]">
-                    <div class="cotegory-card relative">
-                        <img src="images/image/hotel.png" alt="hotel">
-                        <h2 class="absolute bottom-[200px] text-[22px] font-[400]">Для отелей</h2>
-                        <button class="absolute bottom-[100px] border-[1px] border-solid-[black] p-[12px]">
-                            Перейти
-                        </button>
-                    </div>
-                    <div class="cotegory-card relative">
-                        <img src="images/image/hotel.png" alt="hotel">
-                        <h2 class="absolute bottom-[200px] text-[22px] font-[400]">Для отелей</h2>
-                        <button class="absolute bottom-[100px] border-[1px] border-solid-[black] p-[12px]">
-                            Перейти
-                        </button>
-                    </div>
-                </div>
-                <button class="bg-[#4295E4] text-white p-[10px] ml-[590px] ">
+                <button class="bg-[#4295E4] text-white p-[10px] mt-12 mx-auto w-[220px] block">
                     Все категории
                 </button>
             </div>
         </section>
-        <section class="containers">
-            <div class="popular-product-wrapper flex justify-between items-center">
+        <section class="containers ">
+            <div class="popular-product-wrapper flex justify-between items-center mt-10">
                 <h2 class="text-[44px] ">Наши популярные продукты</h2>
                 <div class="">
                     <button class="text-[50px] mr-[20px] text-[#C4CDD5]">
@@ -184,33 +199,61 @@
                     <button class="text-[50px]">›</button>
                 </div>
             </div>
-            <div class="popular-cards-wrapper flex justify-between">
-                <div class="popular-card">
-                    <img src="images/image/hotel-door.png" alt="hotel-door">
+            <div class="popular-cards-wrapper flex justify-between mt-20">
+                <div class="popular-card fle relative">
+                    <img src="images/image/hotel-door-2.png" alt="hotel-door">
+                    <button class="flex absolute top-4 left-2"><img src="images/icons/have.svg" alt="have">
+                        В наличии</button>
+                    <button class="flex absolute top-15 left-3 bg-white pl-[5px] pr-[5px] "><img
+                            src="images/icons/gift.svg" alt="" class="w-[12px] mr-[5px]">
+                        Подарок</button>
+                    <button class="flex absolute top-5 left-55 bg-white pl-[5px] pr-[5px]">
+                        SALE</button>
                     <p class="text-[#454F5B] text-[16px] w-[264px]">Дверной Замок Golden Soft для отеля</p>
                     <div class="flex gap-x-[20px]">
                         <p class="text-[18px]">33 000₽</p>
                         <p class="text-[#454F5B] text-[18px] line-through">37 000₽</p>
                     </div>
                 </div>
-                <div class="popular-card">
-                    <img src="images/image/hotel-door.png" alt="hotel-door">
+                <div class="popular-card fle relative">
+                    <img src="images/image/hotel-gold-2.png" alt="hotel-door">
+                    <button class="flex absolute top-4 left-2"><img src="images/icons/have.svg" alt="have">
+                        В наличии</button>
+                    <button class="flex absolute top-15 left-3 bg-white pl-[5px] pr-[5px] "><img
+                            src="images/icons/gift.svg" alt="" class="w-[12px] mr-[5px]">
+                        Подарок</button>
+                    <button class="flex absolute top-5 left-55 bg-white pl-[5px] pr-[5px]">
+                        SALE</button>
                     <p class="text-[#454F5B] text-[16px] w-[264px]">Дверной Замок Golden Soft для отеля</p>
                     <div class="flex gap-x-[20px]">
                         <p class="text-[18px]">33 000₽</p>
                         <p class="text-[#454F5B] text-[18px] line-through">37 000₽</p>
                     </div>
                 </div>
-                <div class="popular-card">
-                    <img src="images/image/hotel-door.png" alt="hotel-door">
+                <div class="popular-card fle relative">
+                    <img src="images/image/offise-2.png" alt="hotel-door">
+                    <button class="flex absolute top-4 left-2"><img src="images/icons/have.svg" alt="have">
+                        В наличии</button>
+                    <button class="flex absolute top-15 left-3 bg-white pl-[5px] pr-[5px] "><img
+                            src="images/icons/gift.svg" alt="" class="w-[12px] mr-[5px]">
+                        Подарок</button>
+                    <button class="flex absolute top-5 left-55 bg-white pl-[5px] pr-[5px]">
+                        SALE</button>
                     <p class="text-[#454F5B] text-[16px] w-[264px]">Дверной Замок Golden Soft для отеля</p>
                     <div class="flex gap-x-[20px]">
                         <p class="text-[18px]">33 000₽</p>
                         <p class="text-[#454F5B] text-[18px] line-through">37 000₽</p>
                     </div>
                 </div>
-                <div class="popular-card">
-                    <img src="images/image/hotel-door.png" alt="hotel-door">
+                <div class="popular-card fle relative">
+                    <img src="images/image/offise-circle.png" alt="hotel-door">
+                    <button class="flex absolute top-4 left-2"><img src="images/icons/have.svg" alt="have">
+                        В наличии</button>
+                    <button class="flex absolute top-15 left-3 bg-white pl-[5px] pr-[5px] "><img
+                            src="images/icons/gift.svg" alt="" class="w-[12px] mr-[5px]">
+                        Подарок</button>
+                    <button class="flex absolute top-5 left-55 bg-white pl-[5px] pr-[5px]">
+                        SALE</button>
                     <p class="text-[#454F5B] text-[16px] w-[264px]">Дверной Замок Golden Soft для отеля</p>
                     <div class="flex gap-x-[20px]">
                         <p class="text-[18px]">33 000₽</p>
@@ -219,22 +262,23 @@
                 </div>
             </div>
         </section>
-        <section class="bg-[#F2F8FF] ">
+        <section class="bg-[#F2F8FF] mt-[50px] pt-20 pb-20">
             <div class="containers">
                 <h2 class="text-[44px] text-center">Мы Вам перезвоним</h2>
                 <p class="text-[16px] text-center">Если у вас возникли какие-то вопросы или проблемы,
                     заполните форму и мы<br> Вам перезвоним.</p>
                 <form action="" class="">
                     <div class="input-wrapper mt-[50px] flex items-center justify-center">
-                        <input type="text" placeholder="Ваше имя" class="bg-[#161C240A]  w-[240px] h-[50px] ">
-                        <input type="email" placeholder="Ваш Email" class="bg-[#161C240A] w-[240px] h-[50px] ml-[20px]">
+                        <input type="text" placeholder="Ваше имя" class="bg-[#161C240A]  w-[240px] h-[50px] pl-2">
+                        <input type="email" placeholder="Ваш Email"
+                            class="bg-[#161C240A] w-[240px] h-[50px] ml-[20px] pl-2">
                         <button class="bg-[#4295E4] text-white  w-[240px] h-[50px] ml-[50px]">Отправить</button>
                     </div>
                 </form>
             </div>
         </section>
     </main>
-    <footer class="bg-[#0D2436] mt-[50px]">
+    <footer class="bg-[#0D2436] ">
         <div class="containers p-[50px] flex justify-between text-white">
             <img src="images/image/Logo.png" alt="logo" class="w-[105px] h-[88px]">
             <div class="novigation">
@@ -244,7 +288,7 @@
                 <p>Оптовая продажа</p>
                 <p>О нас</p>
             </div>
-             <div class="novigation">
+            <div class="novigation">
                 <h3 class="text-[18px] font-[500]">Наши контакты</h3>
                 <p class="mt-[30px]">Телефоны</p>
                 <p class="mt-[30px]">+7 (988) 565 00 38</p>
@@ -253,11 +297,11 @@
                 <p class="mt-[30px]">vladpertcev@mail.ru</p>
                 <p class="mt-[30px]">korobko416@gmail.com</p>
             </div>
-             <div class="novigation">
+            <div class="novigation">
                 <h3 class="text-[18px] font-[500]">Наш адрес</h3>
                 <p class="w-[182px]">Россия, Ростов-на-Дону ул. Богачева, 16</p>
             </div>
-             <div class="novigation">
+            <div class="novigation">
                 <h3 class="text-[18px] font-[500]">информация</h3>
                 <p>Доставка и оплата</p>
                 <p>Возврат товара</p>
