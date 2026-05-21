@@ -106,81 +106,88 @@
         </section>
         <section>
             <div class=" sm:text-[16px] md:review-wrapper bg-[#F2F8FF] p-10">
-                <div class="sm:flex xl:justify-around items-center p-1">
-                    <div class="">
-                        <div class="reciev text-center">
-                            <h5 class="text-[24px] md:text-[32px]">372</h5>
-                            <p class="text-[14px] md:text-[16px]">Продаж в день</p>
-                        </div>
-                        <div class="reciev text-center">
-                            <h5 c class="text-[24px] md:text-[32px]">20</h5>
-                            <p class="text-[14px] md:text-[16px]">Лет на рынке</p>
-                        </div>
+                <div class="grid grid-cols-2 xl:grid-cols-4 p-1">
+
+                    <div class="reciev text-center">
+                        <h5 class="text-[24px] md:text-[32px]">372</h5>
+                        <p class="text-[14px] md:text-[16px]">Продаж в день</p>
                     </div>
-                    <div class="">
-                        <div class="reciev text-center">
-                            <h5 class="text-[24px] md:text-[32px]">372</h5>
-                            <p class="text-[14px] md:text-[16px]">Продаж в день</p>
-                        </div>
-                        <div class="reciev text-center">
-                            <h5 c class="text-[24px] md:text-[32px]">20</h5>
-                            <p class="text-[14px] md:text-[16px]">Лет на рынке</p>
-                        </div>
+                    <div class="reciev text-center">
+                        <h5 c class="text-[24px] md:text-[32px]">20</h5>
+                        <p class="text-[14px] md:text-[16px]">Лет на рынке</p>
                     </div>
+                    <div class="reciev text-center">
+                        <h5 class="text-[24px] md:text-[32px]">372</h5>
+                        <p class="text-[14px] md:text-[16px]">Продаж в день</p>
+                    </div>
+                    <div class="reciev text-center">
+                        <h5 c class="text-[24px] md:text-[32px]">20</h5>
+                        <p class="text-[14px] md:text-[16px]">Лет на рынке</p>
+                    </div>
+
                 </div>
             </div>
             <div class="containers mt-20">
                 <h2 class="text-[44px] text-center  font-[600] mt-20">Почему GoldenService?</h2>
-                <div class="work-wrapper ">
-                    <div class="why-cars-wrapper">
-                        <div class=" xl:why-card w-[393px]">
-                            <img src="images/image/return.png" alt="return" class="ml-[160px] return-img w-[76px]">
-                            <p class="text-center">Возврат удвоенной стоимости каждого замка в случае брака.</p>
-                        </div>
-                        <div class="why-card w-[393px]">
-                            <img src="images/image/evaluate.png" alt="return" class="ml-[160px] return-img w-[82px]">
-                            <p class="text-center">Возврат удвоенной стоимости каждого замка в случае брака.</p>
-                        </div>
-                        <div class="why-card w-[393px]">
-                            <img src="images/image/return.png" alt="return" class="ml-[160px] return-img w-[76px]">
-                            <p class="text-center">Возврат удвоенной стоимости каждого замка в случае брака.</p>
-                        </div>
+                <div
+                    class="work-wrapper flex flex-col space-y-7 xl:flex-row w-full xl:justify-between xl:space-y-0 xl:mt-10 px-4 xl:px-0">
+                    <div
+                        class="border-t border-b border-r-0 border-l-0 py-5 xl:w-[393px] xl:border-t-0 xl:border-b-0 xl:border-r xl:border-l border-[1px] border-[#C4CDD5] px-2 text-center">
+                        <img src="images/image/return.png" alt="return"
+                            class="ml-[150px] return-img w-[76px] md:w-[76px]">
+                        <p class="flex justify-center mx-auto  ">Возврат удвоенной стоимости каждого замка в случае
+                            брака.</p>
                     </div>
+                    <div
+                        class="border-t border-b border-r-0 border-l-0 py-5 xl:w-[393px] xl:border-t-0 xl:border-b-0 xl:border-r xl:border-l border-[1px] border-[#C4CDD5] px-2 text-center ">
+                        <img src="images/image/evaluate.png" alt="return" class="ml-[150px] return-img w-[82px]">
+                        <p class="text-center">Возврат удвоенной стоимости каждого замка в случае брака.</p>
+                    </div>
+                    <div
+                        class="border-t border-b border-r-0 border-l-0 py-5 xl:w-[393px] xl:border-t-0 xl:border-b-0 xl:border-r xl:border-l border-[1px] border-[#C4CDD5] px-2 text-center ">
+                        <img src="images/image/return.png" alt="return" class="ml-[150px] return-img w-[76px]">
+                        <p class="text-center">Возврат удвоенной стоимости каждого замка в случае брака.</p>
+                    </div>
+
                 </div>
         </section>
         <section class="mt-[50px]">
-            <div class="containers">
+            <div class="containers ml-4">
                 <h2 class="text-[44px] text-center font-[600]">Категории</h2>
-                <div class="cotegory-card-wrapper flex flex-wrap  gap-10 mt-30">
-                    <div class="cotegory-card relative">
-                        <img src="images/image/hotel.png" alt="hotel">
-                        <h2 class="absolute bottom-[100px] left-10 text-[22px] font-[400]">Для отелей</h2>
+                <div class="cotegory-card-wrapper flex flex-wrap  gap-10 mt-30 p-">
+                    <div class="w-[161px] flex flex-col justify-end relative md:w-[600px]">
+                        <img src="images/image/hotel.png" alt="hotel" class="w-[161px] xl:w-[600px]">
+                        <h2 class="absolute ml-[60px] items-end xl:bottom-[100px] xl:left-10 xl:text-[22px] xl:font-[400]">Для отелей
+                        </h2>
                         <button
-                            class="absolute w-[220px] bottom-[40px] left-10 border-[1px] border-solid-[black] p-[12px]">
+                            class="hidden md:absolute w-[220px] bottom-[40px] left-10 border-[1px] border-solid-[black] p-[12px]">
                             Перейти
                         </button>
                     </div>
-                    <div class="cotegory-card relative">
-                        <img src="images/image/shksaf.png" alt="hotel">
-                        <h2 class="absolute bottom-[100px] left-10 text-[22px] font-[400]">Для шкафчиков</h2>
+                   <div class="w-[161px] flex flex-col justify-end relative md:w-[600px]">
+                        <img src="images/image/shksaf.png" alt="hotel" class="w-[161px] xl:w-[600px]">
+                        <h2 class="absolute ml-[60px] w-[150px] items-end xl:bottom-[100px] xl:left-10 xl:text-[22px] xl:font-[400]">Для шкафчиков
+                        </h2>
                         <button
-                            class="absolute w-[220px] bottom-[40px] left-10 border-[1px] border-solid-[black] p-[12px]">
+                            class="hidden md:absolute w-[220px] bottom-[40px] left-10 border-[1px] border-solid-[black] p-[12px]">
                             Перейти
                         </button>
                     </div>
-                    <div class="cotegory-card relative">
-                        <img src="images/image/ofis.png" alt="hotel">
-                        <h2 class="absolute bottom-[100px] left-10 text-[22px] font-[400]">Для офисов</h2>
+                   <div class="w-[161px] flex flex-col justify-end relative md:w-[600px]">
+                        <img src="images/image/ofis.png" alt="hotel" class="w-[161px] xl:w-[600px]">
+                        <h2 class="absolute ml-[60px] items-end xl:bottom-[100px] xl:left-10 xl:text-[22px] xl:font-[400]">Для офисов
+                        </h2>
                         <button
-                            class="absolute w-[220px] bottom-[40px] left-10 border-[1px] border-solid-[black] p-[12px]">
+                            class="hidden md:absolute w-[220px] bottom-[40px] left-10 border-[1px] border-solid-[black] p-[12px]">
                             Перейти
                         </button>
                     </div>
-                    <div class="cotegory-card relative">
-                        <img src="images/image/house.png" alt="hotel">
-                        <h2 class="absolute bottom-[100px] left-10 text-[22px] font-[400]">Замки для дома</h2>
+                  <div class="w-[161px] flex flex-col justify-end relative md:w-[600px]">
+                        <img src="images/image/house.png" alt="hotel" class="w-[161px] xl:w-[600px]">
+                        <h2 class="absolute ml-[60px] w-[150px] items-end xl:bottom-[100px] xl:left-10 xl:text-[22px] xl:font-[400]">Замки для дома
+                        </h2>
                         <button
-                            class="absolute w-[220px] bottom-[40px] left-10 border-[1px] border-solid-[black] p-[12px]">
+                            class="hidden md:absolute w-[220px] bottom-[40px] left-10 border-[1px] border-solid-[black] p-[12px]">
                             Перейти
                         </button>
                     </div>
@@ -190,16 +197,17 @@
                 </button>
             </div>
         </section>
-        <section class="containers ">
+        <section class="containers p-8">
             <div class="popular-product-wrapper flex justify-between items-center mt-10">
-                <h2 class="text-[44px] ">Наши популярные продукты</h2>
+                <h2 class="text-black-[34px] md:text-[44px] ">Наши популярные продукты</h2>
                 <div class="">
-                    <button class="text-[50px] mr-[20px] text-[#C4CDD5]">
+                    <button class="button text-[50px] mr-[20px] text-[#C4CDD5]">
                         ‹</button>
-                    <button class="text-[50px]">›</button>
+                    <button class="button text-[50px]">›</button>
                 </div>
             </div>
-            <div class="popular-cards-wrapper flex justify-between mt-20">
+            <div
+                class="popular-cards-wrapper flex justify-between mt-20 min-w-[320px] xl:w-full translate-x-auto overflow-scroll gap-10 px-4 xl:px-0">
                 <div class="popular-card fle relative">
                     <img src="images/image/hotel-door-2.png" alt="hotel-door">
                     <button class="flex absolute top-4 left-2"><img src="images/icons/have.svg" alt="have">
@@ -262,49 +270,56 @@
                 </div>
             </div>
         </section>
-        <section class="bg-[#F2F8FF] mt-[50px] pt-20 pb-20">
+        <section class="bg-[#F2F8FF] mt-[50px] pt-20 pb-20 ">
             <div class="containers">
                 <h2 class="text-[44px] text-center">Мы Вам перезвоним</h2>
                 <p class="text-[16px] text-center">Если у вас возникли какие-то вопросы или проблемы,
                     заполните форму и мы<br> Вам перезвоним.</p>
                 <form action="" class="">
-                    <div class="input-wrapper mt-[50px] flex items-center justify-center">
-                        <input type="text" placeholder="Ваше имя" class="bg-[#161C240A]  w-[240px] h-[50px] pl-2">
+                    <div
+                        class=" sm:mx-auto sm:mr-[50px]  sm:justify-center sm:items-center ml-[50px] mt-20 xl:mt-[50px] xl:flex xl:items-center xl:justify-evenly">
+                        <input type="text" placeholder="Ваше имя"
+                            class="bg-[#161C240A] w-[300px] h-[50px] p-2 xl:w-[240px] xl:h-[50px] xl:pl-2">
                         <input type="email" placeholder="Ваш Email"
-                            class="bg-[#161C240A] w-[240px] h-[50px] ml-[20px] pl-2">
-                        <button class="bg-[#4295E4] text-white  w-[240px] h-[50px] ml-[50px]">Отправить</button>
+                            class=" bg-[#161C240A] w-[300px] h-[50px] mt-3  p-2 xl:w-[240px] xl:h-[50px] xl:pl-2">
+                        <button
+                            class="bg-[#4295E4] text-white  w-[300px] h-[50px] mt-3  xl:w-[240px] xl:h-[50px] xl:pl-2">Отправить</button>
                     </div>
                 </form>
             </div>
         </section>
     </main>
-    <footer class="bg-[#0D2436] ">
-        <div class="containers p-[50px] flex justify-between text-white">
+    <footer class="bg-[#0D2436] p-8">
+        <div class="containers flex flex-col text-white pt-10  xl:p-[50px] xl:flex xl:justify-between xl:text-white ">
             <img src="images/image/Logo.png" alt="logo" class="w-[105px] h-[88px]">
-            <div class="novigation">
-                <h3 class="text-[18px] font-[500]">Навигация</h3>
-                <p>Главная</p>
-                <p>Каталог</p>
-                <p>Оптовая продажа</p>
-                <p>О нас</p>
+            <div class="flex justify-between mt-10">
+                <div class="">
+                    <h3 class="text-[18px] font-[500]">Навигация</h3>
+                    <p>Главная</p>
+                    <p>Каталог</p>
+                    <p>Оптовая продажа</p>
+                    <p>О нас</p>
+                </div>
+                <div class=" pb-[50px]">
+                    <h3 class="text-[18px] font-[500]">Наши контакты</h3>
+                    <p class="mt-[30px]">Телефоны</p>
+                    <p class="mt-[20px]">+7 (988) 565 00 38</p>
+                    <p class="mt-[20px]">+375 33 662 82 56</p>
+                    <p class="mt-[20px]">Email</p>
+                    <p class="mt-[20px]">vladpertcev@mail.ru</p>
+                    <p class="mt-[20px]">korobko416@gmail.com</p>
+                </div>
             </div>
-            <div class="novigation">
-                <h3 class="text-[18px] font-[500]">Наши контакты</h3>
-                <p class="mt-[30px]">Телефоны</p>
-                <p class="mt-[30px]">+7 (988) 565 00 38</p>
-                <p class="mt-[30px]">+375 33 662 82 56</p>
-                <p class="mt-[30px]">Email</p>
-                <p class="mt-[30px]">vladpertcev@mail.ru</p>
-                <p class="mt-[30px]">korobko416@gmail.com</p>
-            </div>
-            <div class="novigation">
-                <h3 class="text-[18px] font-[500]">Наш адрес</h3>
-                <p class="w-[182px]">Россия, Ростов-на-Дону ул. Богачева, 16</p>
-            </div>
-            <div class="novigation">
-                <h3 class="text-[18px] font-[500]">информация</h3>
-                <p>Доставка и оплата</p>
-                <p>Возврат товара</p>
+            <div class="flex justify-between">
+                <div class="novigation">
+                    <h3 class="text-[18px] font-[500]">Наш адрес</h3>
+                    <p class="w-[182px]">Россия, Ростов-на-Дону ул. Богачева, 16</p>
+                </div>
+                <div class="novigation">
+                    <h3 class="text-[18px] font-[500]">информация</h3>
+                    <p>Доставка и оплата</p>
+                    <p>Возврат товара</p>
+                </div>
             </div>
         </div>
     </footer>
